@@ -1,0 +1,18 @@
+﻿column,type,method,outliers_count,outliers_pct,lower_bound,upper_bound,notes
+gender,object,N/A (non-numeric),,,,,Skipped: non-numeric column
+age,float64,IQR(k=1.5),0.0,0.0,-29.0,115.0,
+age,float64,RobustZ(thr=3.5),0.0,0.0,,,
+hypertension,int64,IQR(k=1.5),0.0,0.0,,,
+hypertension,int64,RobustZ(thr=3.5),0.0,0.0,,,
+heart_disease,int64,IQR(k=1.5),0.0,0.0,,,
+heart_disease,int64,RobustZ(thr=3.5),0.0,0.0,,,
+ever_married,object,N/A (non-numeric),,,,,Skipped: non-numeric column
+work_type,object,N/A (non-numeric),,,,,Skipped: non-numeric column
+Residence_type,object,N/A (non-numeric),,,,,Skipped: non-numeric column
+avg_glucose_level,float64,IQR(k=1.5),627.0,12.2701,21.977500000000006,169.35750000000002,
+avg_glucose_level,float64,RobustZ(thr=3.5),567.0,11.0959,,,
+bmi,float64,IQR(k=1.5),110.0,2.1526,9.099999999999998,47.5,
+bmi,float64,RobustZ(thr=3.5),58.0,1.135,,,
+smoking_status,object,N/A (non-numeric),,,,,Skipped: non-numeric column
+stroke,int64,IQR(k=1.5),0.0,0.0,,,
+stroke,int64,RobustZ(thr=3.5),0.0,0.0,,,
